@@ -3028,3 +3028,96 @@
 2025-07-15 20:28:45,833 - WARNING - Security Event - ADMIN_LOGOUT: ::1 - Admin: unknown_admin
 2025-07-15 20:28:45,834 - INFO - ::1 - - [15/Jul/2025 20:28:45] "[32mGET /admin/logout HTTP/1.1[0m" 302 -
 2025-07-15 20:28:45,845 - INFO - ::1 - - [15/Jul/2025 20:28:45] "GET /admin/login HTTP/1.1" 200 -
+2025-08-12 00:15:59,873 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:10000
+ * Running on http://192.168.1.36:10000
+2025-08-12 00:15:59,873 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 00:15:59,875 - INFO -  * Restarting with stat
+2025-08-12 00:16:00,491 - WARNING -  * Debugger is active!
+2025-08-12 00:16:00,496 - INFO -  * Debugger PIN: 568-880-480
+2025-08-12 00:16:05,650 - INFO - 127.0.0.1 - - [12/Aug/2025 00:16:05] "GET / HTTP/1.1" 200 -
+2025-08-12 00:16:05,818 - INFO - 127.0.0.1 - - [12/Aug/2025 00:16:05] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-12 00:16:05,819 - INFO - 127.0.0.1 - - [12/Aug/2025 00:16:05] "GET /static/script.js HTTP/1.1" 200 -
+2025-08-12 00:16:06,066 - INFO - 127.0.0.1 - - [12/Aug/2025 00:16:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-12 00:16:21,471 - WARNING - Security Event - LOGIN_FAILED: 127.0.0.1 - Wrong password for: john_doe
+2025-08-12 00:16:21,472 - INFO - 127.0.0.1 - - [12/Aug/2025 00:16:21] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-08-12 00:19:33,377 - INFO - 127.0.0.1 - - [12/Aug/2025 00:19:33] "GET /admin/login HTTP/1.1" 200 -
+2025-08-12 00:20:43,191 - WARNING - Security Event - ADMIN_LOGIN_SUCCESS: 127.0.0.1 - Hardcoded admin login
+2025-08-12 00:20:43,193 - INFO - 127.0.0.1 - - [12/Aug/2025 00:20:43] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-08-12 00:20:43,211 - INFO - 127.0.0.1 - - [12/Aug/2025 00:20:43] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-08-12 00:20:43,261 - INFO - 127.0.0.1 - - [12/Aug/2025 00:20:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-08-12 00:20:43,569 - INFO - 127.0.0.1 - - [12/Aug/2025 00:20:43] "GET /admin/blocked-ips HTTP/1.1" 200 -
+2025-08-12 00:20:43,589 - INFO - 127.0.0.1 - - [12/Aug/2025 00:20:43] "GET /admin/security-events HTTP/1.1" 200 -
+2025-08-12 00:22:45,946 - ERROR - Error saving blocked IPs: [WinError 183] Cannot create a file when that file already exists: 'blocked_ips.json.tmp' -> 'blocked_ips.json'
+2025-08-12 00:22:45,949 - WARNING - Security Event - IP_BLOCKED: 127.0.0.1 - SQL injection attempt: json:username=' UNION SELECT 1,group_concat(username||':'||password),1,group_concat(name),group_concat(email),group_concat(major),group_concat(gpa) FROM students--
+2025-08-12 00:22:49,084 - INFO - Email notification sent: Security Alert: IP Blocked - 127.0.0.1
+2025-08-12 00:22:49,086 - INFO - 127.0.0.1 - - [12/Aug/2025 00:22:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-08-12 00:22:49,110 - INFO - 127.0.0.1 - - [12/Aug/2025 00:22:49] "[31m[1mGET /access-denied HTTP/1.1[0m" 403 -
+2025-08-12 00:22:49,143 - INFO - 127.0.0.1 - - [12/Aug/2025 00:22:49] "[31m[1mGET /access-denied HTTP/1.1[0m" 403 -
+2025-08-12 00:22:49,194 - INFO - 127.0.0.1 - - [12/Aug/2025 00:22:49] "[31m[1mGET /static/style.css HTTP/1.1[0m" 403 -
+2025-08-12 00:35:12,627 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:10000
+ * Running on http://192.168.1.36:10000
+2025-08-12 00:35:12,628 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 00:35:12,629 - INFO -  * Restarting with stat
+2025-08-12 00:35:13,133 - WARNING -  * Debugger is active!
+2025-08-12 00:35:13,138 - INFO -  * Debugger PIN: 568-880-480
+2025-08-12 00:35:15,976 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:15] "GET / HTTP/1.1" 200 -
+2025-08-12 00:35:16,134 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:16] "GET /static/style.css HTTP/1.1" 200 -
+2025-08-12 00:35:16,138 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:16] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-08-12 00:35:23,188 - WARNING - Security Event - LOGIN_FAILED: 127.0.0.1 - Wrong password for: john_doe
+2025-08-12 00:35:23,189 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:23] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-08-12 00:35:26,036 - WARNING - Security Event - LOGIN_FAILED: 127.0.0.1 - Wrong password for: john_doe
+2025-08-12 00:35:26,036 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:26] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-08-12 00:35:28,689 - WARNING - Security Event - LOGIN_FAILED: 127.0.0.1 - Wrong password for: john_doe
+2025-08-12 00:35:28,690 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:28] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-08-12 00:35:31,120 - WARNING - Security Event - LOGIN_FAILED: 127.0.0.1 - Wrong password for: john_doe
+2025-08-12 00:35:31,121 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:31] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-08-12 00:35:39,642 - WARNING - Security Event - LOGIN_FAILED: 127.0.0.1 - Wrong password for: john_doe
+2025-08-12 00:35:39,643 - INFO - 127.0.0.1 - - [12/Aug/2025 00:35:39] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-10-23 14:42:25,882 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:10000
+ * Running on http://10.100.46.58:10000
+2025-10-23 14:42:25,884 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 14:42:25,888 - INFO -  * Restarting with stat
+2025-10-23 14:42:26,584 - WARNING -  * Debugger is active!
+2025-10-23 14:42:26,606 - INFO -  * Debugger PIN: 162-077-195
+2025-10-23 14:42:37,937 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:37] "GET / HTTP/1.1" 200 -
+2025-10-23 14:42:38,522 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:38] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-23 14:42:38,621 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:38] "GET /static/script.js HTTP/1.1" 200 -
+2025-10-23 14:42:39,225 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-23 14:42:54,961 - ERROR - Error saving blocked IPs: [WinError 183] Cannot create a file when that file already exists: 'blocked_ips.json.tmp' -> 'blocked_ips.json'
+2025-10-23 14:42:54,971 - WARNING - Security Event - IP_BLOCKED: 127.0.0.1 - SQL injection attempt: json:username= ' UNION SELECT 'Table: ' || name || ' | Column: ' || sql,1,1,1,1,1,1 FROM sqlite_master WHERE type='table'; --
+2025-10-23 14:42:57,373 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-10-23 14:42:57,461 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:57] "[31m[1mGET /access-denied HTTP/1.1[0m" 403 -
+2025-10-23 14:42:57,524 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:57] "[31m[1mGET /static/style.css HTTP/1.1[0m" 403 -
+2025-10-23 14:42:58,123 - INFO - Email notification sent: Security Alert: IP Blocked - 127.0.0.1
+2025-10-23 14:42:58,125 - INFO - 127.0.0.1 - - [23/Oct/2025 14:42:58] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-10-23 14:43:27,606 - INFO - 127.0.0.1 - - [23/Oct/2025 14:43:27] "[31m[1mGET /admin/login HTTP/1.1[0m" 403 -
+2025-10-23 14:43:27,828 - INFO - 127.0.0.1 - - [23/Oct/2025 14:43:27] "[31m[1mGET /static/style.css HTTP/1.1[0m" 403 -
+2025-10-23 14:44:10,006 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:10000
+ * Running on http://10.100.46.58:10000
+2025-10-23 14:44:10,006 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-23 14:44:10,008 - INFO -  * Restarting with stat
+2025-10-23 14:44:10,637 - WARNING -  * Debugger is active!
+2025-10-23 14:44:10,642 - INFO -  * Debugger PIN: 162-077-195
+2025-10-23 14:44:17,983 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:17] "GET / HTTP/1.1" 200 -
+2025-10-23 14:44:18,539 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:18] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-23 14:44:18,541 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:18] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-10-23 14:44:18,615 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-23 14:44:26,025 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:26] "[31m[1mGET /admin/dashboard HTTP/1.1[0m" 403 -
+2025-10-23 14:44:32,593 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:32] "GET /admin/login HTTP/1.1" 200 -
+2025-10-23 14:44:44,042 - WARNING - Security Event - ADMIN_LOGIN_SUCCESS: 127.0.0.1 - Hardcoded admin login
+2025-10-23 14:44:44,045 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:44] "[32mPOST /admin/login HTTP/1.1[0m" 302 -
+2025-10-23 14:44:44,204 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:44] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-10-23 14:44:44,250 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-23 14:44:44,508 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:44] "GET /admin/blocked-ips HTTP/1.1" 200 -
+2025-10-23 14:44:44,546 - INFO - 127.0.0.1 - - [23/Oct/2025 14:44:44] "GET /admin/security-events HTTP/1.1" 200 -
+2025-10-23 14:45:15,525 - ERROR - Error saving blocked IPs: [WinError 183] Cannot create a file when that file already exists: 'blocked_ips.json.tmp' -> 'blocked_ips.json'
+2025-10-23 14:45:15,532 - WARNING - Security Event - IP_UNBLOCKED: 127.0.0.1 - Admin unblocked IP: 192.168.1.30
+2025-10-23 14:45:15,554 - INFO - 127.0.0.1 - - [23/Oct/2025 14:45:15] "POST /admin/unblock-ip HTTP/1.1" 200 -

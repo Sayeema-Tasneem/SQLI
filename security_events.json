@@ -172,3 +172,14 @@
 {"timestamp": "2025-07-15T20:27:56.969661", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Username not found: abc"}
 {"timestamp": "2025-07-15T20:28:00.447229", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Username not found: abc"}
 {"timestamp": "2025-07-15T20:28:45.831978", "ip": "::1", "event_type": "ADMIN_LOGOUT", "details": "Admin: unknown_admin"}
+{"timestamp": "2025-08-12T00:16:21.470466", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Wrong password for: john_doe"}
+{"timestamp": "2025-08-12T00:20:43.190421", "ip": "127.0.0.1", "event_type": "ADMIN_LOGIN_SUCCESS", "details": "Hardcoded admin login"}
+{"timestamp": "2025-08-12T00:22:45.948165", "ip": "127.0.0.1", "event_type": "IP_BLOCKED", "details": "SQL injection attempt: json:username=' UNION SELECT 1,group_concat(username||':'||password),1,group_concat(name),group_concat(email),group_concat(major),group_concat(gpa) FROM students--"}
+{"timestamp": "2025-08-12T00:35:23.187492", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Wrong password for: john_doe"}
+{"timestamp": "2025-08-12T00:35:26.035378", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Wrong password for: john_doe"}
+{"timestamp": "2025-08-12T00:35:28.688502", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Wrong password for: john_doe"}
+{"timestamp": "2025-08-12T00:35:31.119641", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Wrong password for: john_doe"}
+{"timestamp": "2025-08-12T00:35:39.641843", "ip": "127.0.0.1", "event_type": "LOGIN_FAILED", "details": "Wrong password for: john_doe"}
+{"timestamp": "2025-10-23T14:42:54.966865", "ip": "127.0.0.1", "event_type": "IP_BLOCKED", "details": "SQL injection attempt: json:username= ' UNION SELECT 'Table: ' || name || ' | Column: ' || sql,1,1,1,1,1,1 FROM sqlite_master WHERE type='table'; --"}
+{"timestamp": "2025-10-23T14:44:44.041352", "ip": "127.0.0.1", "event_type": "ADMIN_LOGIN_SUCCESS", "details": "Hardcoded admin login"}
+{"timestamp": "2025-10-23T14:45:15.528008", "ip": "127.0.0.1", "event_type": "IP_UNBLOCKED", "details": "Admin unblocked IP: 192.168.1.30"}
